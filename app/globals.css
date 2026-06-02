@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --background: #000000;
+  --foreground: #ffffff;
+}
+
+html,
+body {
+  background: #000000;
+  color: var(--foreground);
+  /* Prevent horizontal scroll / rubber-banding on iOS */
+  overscroll-behavior-y: none;
+}
+
+/* Respect the iPhone notch / home indicator */
+body {
+  padding-top: env(safe-area-inset-top);
+}
+
+/* Hide scrollbars in chat-like scroll areas while keeping scroll */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Bottom safe-area helper used by sticky input bars */
+.pb-safe {
+  padding-bottom: max(1rem, env(safe-area-inset-bottom));
+}
+
+/* Comfortable minimum touch target */
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}

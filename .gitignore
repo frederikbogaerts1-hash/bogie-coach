@@ -44,3 +44,5 @@ ruvector.db
 
 # logs
 *.log
+
+.vercel
